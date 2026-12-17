@@ -1,6 +1,7 @@
 # SU-NLP-29
 
 This repository contains code for our system paper: "SU NLP 29 at SemEval-2026 Task 5: DynaOrd - Hybrid Dynamic Ordinal Regression with LoRA-Fine-Tuned DeBERTa-v3`
+https://doi.org/10.18653/v1/2026.semeval-1.74
 
 ## Project Overview
 
